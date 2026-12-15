@@ -11,8 +11,8 @@
  ;; itself comes in under it, and glimmer-gl.scene uses its ratoms). The GTK4/GLib
  ;; native libs merge in via the dependency walk (only used by glimmer-gl.gtk).
   :deps {jolt-lang/glimmer-gtk {:git/url "https://github.com/jolt-lang/glimmer-gtk"
-                                :git/tag "v0.2.3"
-                                :git/sha "b8fe1f4f68f855e5c811cd883582fbce62e30fd4"}}
+                                :git/tag "v0.2.4"
+                                :git/sha "d5cdbfb08d6974ee11f52f60bbfac8167da6abf9"}}
 
  ;; OpenGL via the host. On macOS OpenGL ships as a framework; on Linux it's the
  ;; libGL shared object (mesa or the vendor driver). macOS note mirrors glimmer:
